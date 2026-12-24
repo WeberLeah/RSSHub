@@ -81,169 +81,6 @@
   "/12371/:category?": [
     "zvrr"
   ],
-  "/abskoop/": [
-    "zhenhappy"
-  ],
-  "/acs/journal/:id": [
-    "nczitzk"
-  ],
-  "/ajcass/shxyj/:year?/:issue?": [
-    "CNYoki"
-  ],
-  "/apkpure/versions/:pkg/:region?": [
-    "maple3142"
-  ],
-  "/autocentre/": [
-    "driversti"
-  ],
-  "/bnext/": [
-    "johan456789"
-  ],
-  "/cbre/research/:site?/:section?": [
-    "DIYgod"
-  ],
-  "/chinadegrees/:province?": [
-    "TonyRL"
-  ],
-  "/cmde/:cate{.+}?": [
-    "run-ze"
-  ],
-  "/colamanga/:id": [
-    "machsix"
-  ],
-  "/cqut/libnews": [
-    "Colin-XKL"
-  ],
-  "/cqut/news": [
-    "Colin-XKL"
-  ],
-  "/cryptoslate/": [
-    "pseudoyu"
-  ],
-  "/cspengyuan/research/:category?": [
-    "DIYgod"
-  ],
-  "/cupl/jwc": [
-    "Fgju"
-  ],
-  "/dailypush/:sort?": [
-    "TheGeeKing"
-  ],
-  "/dailypush/tag/:tag/:sort?": [
-    "TheGeeKing"
-  ],
-  "/dcard/:section/:type?": [
-    "HenryQW"
-  ],
-  "/deltaio/blog": [
-    "RengarLee"
-  ],
-  "/devolverdigital/blog": [
-    "XXY233"
-  ],
-  "/ebrun/news/:section?": [
-    "DIYgod"
-  ],
-  "/fanfou/favorites/:uid": [
-    "junbaor"
-  ],
-  "/fanfou/home_timeline": [
-    "junbaor"
-  ],
-  "/fanfou/public_timeline/:keyword": [
-    "junbaor"
-  ],
-  "/fanfou/trends": [
-    "junbaor"
-  ],
-  "/fanfou/user_timeline/:uid": [
-    "junbaor"
-  ],
-  "/hkushop/vinyl/:cat?": [
-    "gideonsenku"
-  ],
-  "/ifs/research/:section?": [
-    "DIYgod"
-  ],
-  "/kuaishou/profile/:principalId": [
-    "GuoChen-thlg"
-  ],
-  "/mail/imap/:email/subaddress/:subaddress/:folder{.+}?": [
-    "kt286"
-  ],
-  "/mail/imap/:email/:folder{.+}?": [
-    "kt286"
-  ],
-  "/makerworld/contests": [
-    "TonyRL"
-  ],
-  "/makerworld/trending": [
-    "TonyRL"
-  ],
-  "/makerworld/user/:handle/upload": [
-    "TonyRL"
-  ],
-  "/oceanengine/index/:keyword/toutiao": [
-    "Jkker"
-  ],
-  "/oceanengine/index/:keyword": [
-    "Jkker"
-  ],
-  "/perplexity/blog": [
-    "seeyangzhi"
-  ],
-  "/perplexity/changelog": [
-    "xbot"
-  ],
-  "/picnob/user/:id/:type?": [
-    "TonyRL",
-    "micheal-death",
-    "AiraNadih",
-    "DIYgod",
-    "hyoban",
-    "Rongronggg9"
-  ],
-  "/picnob.info/user/:id/:type?": [
-    "TonyRL"
-  ],
-  "/researchgate/publications/:id": [
-    "nczitzk"
-  ],
-  "/savills/research/:site?": [
-    "DIYgod"
-  ],
-  "/spankbang/new_videos": [
-    "TonyRL"
-  ],
-  "/thewirehindi/category/:category": [
-    "Rjnishant530"
-  ],
-  "/thewirehindi/": [
-    "Rjnishant530"
-  ],
-  "/towardsdatascience/latest": [
-    "mintyfrankie"
-  ],
-  "/uchicago/journals/current/:journal": [
-    "TonyRL"
-  ],
-  "/ups/track/:trackingNumber": [
-    "Aquabet"
-  ],
-  "/uptimerobot/rss/:id/:routeParams?": [
-    "Rongronggg9"
-  ],
-  "/uraaka-joshi/:id": [
-    "SettingDust",
-    "Halcao"
-  ],
-  "/uraaka-joshi/": [
-    "SettingDust",
-    "Halcao"
-  ],
-  "/weekendhk/": [
-    "TonyRL"
-  ],
   "/005/:category?": [
     "junfengP",
     "nczitzk"
@@ -516,6 +353,9 @@
   "/abmedia/index": [
     "Fatpandac"
   ],
+  "/abskoop/": [
+    "zhenhappy"
+  ],
   "/academia/topic/:interest": [
     "K33k0",
     "cscnk52"
@@ -545,6 +385,9 @@
     "nczitzk"
   ],
   "/acpaa/:id?/:name?": [
+    "nczitzk"
+  ],
+  "/acs/journal/:id": [
     "nczitzk"
   ],
   "/acwifi/": [
@@ -585,6 +428,9 @@
   ],
   "/agefans/update": [
     "nczitzk"
+  ],
+  "/agenceurope/bulletin/:lang?": [
+    "pseudoyu"
   ],
   "/agirls/topic_list": [
     "TonyRL"
@@ -658,10 +504,10 @@
   "/aiblog-2xv/archives": [
     "Liao-Ke"
   ],
-  "/aicaijing/latest": [
+  "/aicaijing/cover": [
     "nczitzk"
   ],
-  "/aicaijing/cover": [
+  "/aicaijing/latest": [
     "nczitzk"
   ],
   "/aicaijing/information/:id?": [
@@ -710,6 +556,9 @@
   "/aisixiang/zhuanti/:id": [
     "nczitzk"
   ],
+  "/ajcass/shxyj/:year?/:issue?": [
+    "CNYoki"
+  ],
   "/ajmide/:id": [
     "Fatpandac"
   ],
@@ -755,6 +604,9 @@
   "/allbrightlaw/": [
     "snipersteve"
   ],
+  "/allenai/blog": [
+    "ljh12138164"
+  ],
   "/allpoetry/:order?": [
     "HenryQW"
   ],
@@ -782,6 +634,9 @@
   "/amazon/awsblogs/:locale?": [
     "HankChow"
   ],
+  "/amazon/blogs/:category?": [
+    "ljh12138164"
+  ],
   "/amazon/kindle/software-updates": [
     "IvanWng97"
   ],
@@ -790,6 +645,12 @@
   ],
   "/amd/press-releases/:language?": [
     "ljh12138164"
+  ],
+  "/amis-outlook/market-monitor": [
+    "TonyRL"
+  ],
+  "/amis-outlook/market-news-summary": [
+    "TonyRL"
   ],
   "/amz123/kx": [
     "defp"
@@ -840,6 +701,9 @@
   "/apiseven/blog": [
     "aneasystone"
   ],
+  "/apkpure/versions/:pkg/:region?": [
+    "maple3142"
+  ],
   "/apnews/mobile/:path{.+}?": [
     "dzx-dzx"
   ],
@@ -885,6 +749,9 @@
     "HenryQW",
     "kt286"
   ],
+  "/apple/ml-research/:category?": [
+    "ljh12138164"
+  ],
   "/apple/newsroom": [
     "LinxHex"
   ],
@@ -912,9 +779,6 @@
   "/appstorrent/programs": [
     "xzzpig"
   ],
-  "/aqara/:region{(?:cn|kr|eu|us|ru|en)}/:type?": [
-    "nczitzk"
-  ],
   "/aqara/community/:id?/:keyword?": [
     "nczitzk"
   ],
@@ -922,6 +786,9 @@
     "nczitzk"
   ],
   "/aqara/:path{.+}?": [
+    "nczitzk"
+  ],
+  "/aqara/:region{(?:cn|kr|eu|us|ru|en)}/:type?": [
     "nczitzk"
   ],
   "/aqicn/:city/:pollution?": [
@@ -976,10 +843,10 @@
   "/asianfanfics/text-search/:keyword": [
     "KazooTTT"
   ],
-  "/asiantolick/": [
+  "/asiantolick/category/:id": [
     "nczitzk"
   ],
-  "/asiantolick/category/:id": [
+  "/asiantolick/": [
     "nczitzk"
   ],
   "/asiantolick/page/:id": [
@@ -1012,9 +879,6 @@
   "/atcoder/post/:language?/:keyword?": [
     "nczitzk"
   ],
-  "/athome/rent-store/:pref/:city": [
-    "pseudoyu"
-  ],
   "/athome/chintai/:pref/:city/:page?": [
     "pseudoyu"
   ],
@@ -1022,6 +886,9 @@
     "pseudoyu"
   ],
   "/athome/mansion/chuko/:pref/:city": [
+    "pseudoyu"
+  ],
+  "/athome/rent-store/:pref/:city": [
     "pseudoyu"
   ],
   "/atptour/news/:lang?": [
@@ -1032,6 +899,9 @@
   ],
   "/auto-stats/:category?": [
     "nczitzk"
+  ],
+  "/autocentre/": [
+    "driversti"
   ],
   "/autotrader/:query": [
     "HenryQW"
@@ -1066,14 +936,6 @@
   "/bad/:path{.+}?": [
     "nczitzk"
   ],
-  "/baidu/tieba/forum/:kw/:sortBy?": [
-    "u3u",
-    "FlanChanXwO"
-  ],
-  "/baidu/tieba/post/:id": [
-    "u3u",
-    "FlanChanXwO"
-  ],
   "/baidu/baijiahao/:id/:tab?": [
     "TonyRL"
   ],
@@ -1088,7 +950,15 @@
     "u3u",
     "FlanChanXwO"
   ],
+  "/baidu/tieba/forum/:kw/:sortBy?": [
+    "u3u",
+    "FlanChanXwO"
+  ],
   "/baidu/tieba/post/lz/:id": [
+    "u3u",
+    "FlanChanXwO"
+  ],
+  "/baidu/tieba/post/:id": [
     "u3u",
     "FlanChanXwO"
   ],
@@ -1414,12 +1284,12 @@
   "/binance/launchpool": [
     "zhenlohuang"
   ],
-  "/bing/search/:keyword": [
-    "CaoMeiYouRen"
-  ],
   "/bing/:routeParams?": [
     "FHYunCai",
     "LLLLLFish"
+  ],
+  "/bing/search/:keyword": [
+    "CaoMeiYouRen"
   ],
   "/bioone/featured": [
     "nczitzk"
@@ -1483,6 +1353,9 @@
   "/bjp/apod": [
     "HenryQW"
   ],
+  "/bjqtm/exhibition/:type": [
+    "magazian"
+  ],
   "/bjsk/:path?": [
     "TonyRL"
   ],
@@ -1495,14 +1368,14 @@
   "/bjwxdxh/:type?": [
     "Misaka13514"
   ],
+  "/bjx/fd/:type": [
+    "hualiong"
+  ],
   "/bjx/huanbao": [
     "zsimple"
   ],
   "/bjx/gf/:type": [
     "Sxuet"
-  ],
-  "/bjx/fd/:type": [
-    "hualiong"
   ],
   "/blizzard/news-cn/:category?": [
     "zhangpeng2k"
@@ -1540,6 +1413,9 @@
   ],
   "/bmkg/news": [
     "Shinanory"
+  ],
+  "/bnext/": [
+    "johan456789"
   ],
   "/bntnews/:category?": [
     "iamsnn"
@@ -1876,6 +1752,9 @@
   "/cbpanet/dzp_news/:bigId?/:smallId?": [
     "nczitzk"
   ],
+  "/cbre/research/:site?/:section?": [
+    "DIYgod"
+  ],
   "/ccac/news/:type/:lang?": [
     "linbuxiao"
   ],
@@ -1918,9 +1797,6 @@
   "/ccnu/yjs": [
     "shengmaosu"
   ],
-  "/cctv/:site/:category/:name": [
-    "zengxs"
-  ],
   "/cctv/:category": [
     "idealclover",
     "xyqfer"
@@ -1930,6 +1806,9 @@
   ],
   "/cctv/lm/:id?": [
     "nczitzk"
+  ],
+  "/cctv/:site/:category/:name": [
+    "zengxs"
   ],
   "/cczu/jwc/:category?": [
     "stdrc"
@@ -2090,6 +1969,9 @@
     "sanmmm",
     "nczitzk"
   ],
+  "/chinadegrees/:province?": [
+    "TonyRL"
+  ],
   "/chinafactcheck/": [
     "kdanfly"
   ],
@@ -2164,6 +2046,9 @@
   ],
   "/chouti/top/:hour?": [
     "DIYgod"
+  ],
+  "/chrome/blog/:lang?": [
+    "ljh12138164"
   ],
   "/chromium/project-zero-issues": [
     "hellodword"
@@ -2264,6 +2149,9 @@
   ],
   "/cma/channel/:id?": [
     "nczitzk"
+  ],
+  "/cmde/:cate{.+}?": [
+    "run-ze"
   ],
   "/cmpxchg8b/articles": [
     "yuguorui"
@@ -2419,6 +2307,9 @@
   ],
   "/cointelegraph/": [
     "pseudoyu"
+  ],
+  "/colamanga/:id": [
+    "machsix"
   ],
   "/collabo-cafe/category/:category": [
     "cokemine"
@@ -2588,6 +2479,12 @@
   "/cqust/lib/:type?": [
     "binarization"
   ],
+  "/cqut/libnews": [
+    "Colin-XKL"
+  ],
+  "/cqut/news": [
+    "Colin-XKL"
+  ],
   "/cqwu/news/:type?": [
     "Fatpandac"
   ],
@@ -2621,6 +2518,9 @@
   "/crush/pages/:id": [
     "Tsuyumi25"
   ],
+  "/cryptoslate/": [
+    "pseudoyu"
+  ],
   "/cs/:category{.+}?": [
     "nczitzk"
   ],
@@ -2633,6 +2533,9 @@
   ],
   "/csdn/blog/:user": [
     "Jkker"
+  ],
+  "/cspengyuan/research/:category?": [
+    "DIYgod"
   ],
   "/css-tricks/articles": [
     "Rjnishant530"
@@ -2715,6 +2618,9 @@
   "/cum.st/:service?/:id?/:type?": [
     "gekangen"
   ],
+  "/cupl/jwc": [
+    "Fgju"
+  ],
   "/curiouscat/user/:id": [
     "lucasew"
   ],
@@ -2784,6 +2690,12 @@
   "/daily/user/:userId": [
     "TonyRL"
   ],
+  "/dailypush/:sort?": [
+    "TheGeeKing"
+  ],
+  "/dailypush/tag/:tag/:sort?": [
+    "TheGeeKing"
+  ],
   "/damai/activity/:city/:category/:subcategory/:keyword?": [
     "hoilc",
     "Konano"
@@ -2833,6 +2745,9 @@
   ],
   "/dblp/:field": [
     "ytno1"
+  ],
+  "/dcard/:section/:type?": [
+    "HenryQW"
   ],
   "/dcfever/news/:type?": [
     "TonyRL"
@@ -2920,6 +2835,9 @@
   "/deloitte/industries/:category?": [
     "laampui"
   ],
+  "/deltaio/blog": [
+    "RengarLee"
+  ],
   "/denonbu/news/:area?": [
     "outloudvi"
   ],
@@ -2929,6 +2847,9 @@
   "/dev.to/top/:period": [
     "dwemerx",
     "Rjnishant530"
+  ],
+  "/devolverdigital/blog": [
+    "XXY233"
   ],
   "/devtrium/": [
     "Xy2002"
@@ -3268,12 +3189,12 @@
   "/douyin/likes/:uid": [
     "DIYgod"
   ],
+  "/douyin/live/:rid/:showTime?": [
+    "TonyRL"
+  ],
   "/douyin/user/:uid/:routeParams?": [
     "Max-Tortoise",
     "Rongronggg9"
-  ],
-  "/douyin/live/:rid/:showTime?": [
-    "TonyRL"
   ],
   "/douyu/group/:id/:sort?": [
     "nczitzk"
@@ -3387,16 +3308,16 @@
   "/eastday/sh": [
     "saury"
   ],
-  "/eastmoney/gerenzhongxin/guba/:uid": [
-    "AwesomeDog"
-  ],
-  "/eastmoney/gerenzhongxin/trpl/:uid": [
-    "AwesomeDog"
-  ],
   "/eastmoney/gerenzhongxin/cfh/:uid": [
     "AwesomeDog"
   ],
   "/eastmoney/gerenzhongxin/gather/:uid": [
+    "AwesomeDog"
+  ],
+  "/eastmoney/gerenzhongxin/guba/:uid": [
+    "AwesomeDog"
+  ],
+  "/eastmoney/gerenzhongxin/trpl/:uid": [
     "AwesomeDog"
   ],
   "/eastmoney/report/:category": [
@@ -3416,6 +3337,9 @@
   ],
   "/ebc/realtime/:category?": [
     "quiniapiezoelectricity"
+  ],
+  "/ebrun/news/:section?": [
+    "DIYgod"
   ],
   "/ecnu/art": [
     "FrozenStarrrr",
@@ -3619,6 +3543,9 @@
   "/elecfans/soft/:atype": [
     "tian051011"
   ],
+  "/electronicsforu/:category?": [
+    "Rjnishant530"
+  ],
   "/eleduck/jobs": [
     "sfyumi"
   ],
@@ -3690,6 +3617,9 @@
   "/eurogamer/:category?": [
     "mcdp-adk"
   ],
+  "/europa/ercc/maps": [
+    "TonyRL"
+  ],
   "/europapress/:category?": [
     "nczitzk"
   ],
@@ -3748,12 +3678,30 @@
   "/facebook/reels/:id": [
     "TonyRL"
   ],
+  "/facebook/search/:keyword": [
+    "TonyRL"
+  ],
   "/famitsu/category/:category?": [
     "TonyRL"
   ],
   "/fanbox/:creator": [
     "KarasuShin",
     "pseudoyu"
+  ],
+  "/fanfou/favorites/:uid": [
+    "junbaor"
+  ],
+  "/fanfou/home_timeline": [
+    "junbaor"
+  ],
+  "/fanfou/public_timeline/:keyword": [
+    "junbaor"
+  ],
+  "/fanfou/trends": [
+    "junbaor"
+  ],
+  "/fanfou/user_timeline/:uid": [
+    "junbaor"
   ],
   "/fangchan/list/:id?": [
     "nczitzk"
@@ -3775,6 +3723,9 @@
   ],
   "/fantube/r18/creator/:identifier": [
     "TonyRL"
+  ],
+  "/fanxinzhui/episodelist/:id": [
+    "dq19871123"
   ],
   "/fanxinzhui/": [
     "nczitzk"
@@ -3821,6 +3772,9 @@
   "/fediverse/timeline/:account": [
     "DIYgod",
     "pseudoyu"
+  ],
+  "/feedtrade/weekly": [
+    "TonyRL"
   ],
   "/feng/forum/:id/:type?": [
     "TonyRL"
@@ -3936,6 +3890,10 @@
   ],
   "/foresightnews/news": [
     "nczitzk"
+  ],
+  "/foreverblog/feeds": [
+    "7Wate",
+    "a180285"
   ],
   "/forklog/news": [
     "raven428"
@@ -4058,11 +4016,6 @@
     "nczitzk",
     "kennyfong19931"
   ],
-  "/futunn/": [
-    "Wsine",
-    "nczitzk",
-    "kennyfong19931"
-  ],
   "/futunn/topic/:id": [
     "kennyfong19931"
   ],
@@ -4178,22 +4131,6 @@
   "/gc.ca/pm/:language?": [
     "elibroftw"
   ],
-  "/gcores/categories/:id/:tab?": [
-    "MoguCloud",
-    "StevenRCE0",
-    "nczitzk"
-  ],
-  "/gcores/collections/:id/:tab?": [
-    "kudryavka1013",
-    "nczitzk"
-  ],
-  "/gcores/tags/:id/:tab?": [
-    "StevenRCE0",
-    "nczitzk"
-  ],
-  "/gcores/topics/:id/recommend": [
-    "nczitzk"
-  ],
   "/gcores/articles": [
     "nczitzk"
   ],
@@ -4207,11 +4144,20 @@
     "StevenRCE0",
     "nczitzk"
   ],
+  "/gcores/categories/:id/:tab?": [
+    "MoguCloud",
+    "StevenRCE0",
+    "nczitzk"
+  ],
   "/gcores/collections/:id/radios": [
     "kudryavka1013",
     "nczitzk"
   ],
   "/gcores/collections/:id/videos": [
+    "kudryavka1013",
+    "nczitzk"
+  ],
+  "/gcores/collections/:id/:tab?": [
     "kudryavka1013",
     "nczitzk"
   ],
@@ -4232,7 +4178,14 @@
     "StevenRCE0",
     "nczitzk"
   ],
+  "/gcores/tags/:id/:tab?": [
+    "StevenRCE0",
+    "nczitzk"
+  ],
   "/gcores/topics/recommend": [
+    "nczitzk"
+  ],
+  "/gcores/topics/:id/recommend": [
     "nczitzk"
   ],
   "/gcores/users/:id/radios": [
@@ -4489,9 +4442,6 @@
   "/gogoanimehd/recent-releases": [
     "user4302"
   ],
-  "/google/play/:id/:lang?": [
-    "surwall"
-  ],
   "/google/album/:id": [
     "hoilc"
   ],
@@ -4523,6 +4473,9 @@
   "/google/news/:category/:locale": [
     "zoenglinghou",
     "pseudoyu"
+  ],
+  "/google/play/:id/:lang?": [
+    "surwall"
   ],
   "/google/research": [
     "Levix",
@@ -4880,11 +4833,11 @@
   "/gov/pbc/goutongjiaoliu": [
     "nczitzk"
   ],
-  "/gov/pbc/tradeAnnouncement": [
-    "nczitzk"
-  ],
   "/gov/pbc/gzlw": [
     "Fatpandac"
+  ],
+  "/gov/pbc/tradeAnnouncement": [
+    "nczitzk"
   ],
   "/gov/pbc/zcyj": [
     "Fatpandac"
@@ -4968,6 +4921,9 @@
     "laoxua"
   ],
   "/gov/shenzhen/yantian/ytjsj/:caty?": [
+    "nuomi1"
+  ],
+  "/gov/shenzhen/zjj/gkmlpt/:caty?": [
     "nuomi1"
   ],
   "/gov/shenzhen/zjj/xxgk/:caty": [
@@ -5061,6 +5017,9 @@
   ],
   "/gq/news": [
     "IvanWng97"
+  ],
+  "/gq/tw/:category/:subcategory?": [
+    "johan456789"
   ],
   "/grainoil/:category/:id": [
     "nczitzk"
@@ -5284,6 +5243,15 @@
   "/hbut/scs/:type": [
     "LandonLi"
   ],
+  "/hckrnews/:filter?": [
+    "Rjnishant530"
+  ],
+  "/hdmuseum/exhibition/:type": [
+    "magazian"
+  ],
+  "/hdmuseum/news/:type": [
+    "magazian"
+  ],
   "/hdu/auto/:type?": [
     "jalenzz"
   ],
@@ -5454,6 +5422,9 @@
   ],
   "/hko/weather": [
     "calpa"
+  ],
+  "/hkushop/vinyl/:cat?": [
+    "gideonsenku"
   ],
   "/hlju/news/:category?": [
     "LCMs-YoRHa"
@@ -5689,14 +5660,6 @@
   "/huoxian/zone": [
     "p7e4"
   ],
-  "/hupu/bbs/:id?/:order?": [
-    "LogicJake",
-    "nczitzk"
-  ],
-  "/hupu/:category?": [
-    "nczitzk",
-    "hyoban"
-  ],
   "/hupu/all/:id?": [
     "nczitzk"
   ],
@@ -5704,7 +5667,15 @@
     "LogicJake",
     "nczitzk"
   ],
+  "/hupu/bbs/:id?/:order?": [
+    "LogicJake",
+    "nczitzk"
+  ],
   "/hupu/dept/:category?": [
+    "nczitzk",
+    "hyoban"
+  ],
+  "/hupu/:category?": [
     "nczitzk",
     "hyoban"
   ],
@@ -5839,6 +5810,10 @@
     "zphw",
     "nczitzk"
   ],
+  "/idaily/today/:language?": [
+    "zphw",
+    "nczitzk"
+  ],
   "/idolmaster/news/:routeParams?": [
     "keocheung"
   ],
@@ -5883,6 +5858,9 @@
   ],
   "/ifnews/:cid": [
     "Origami404"
+  ],
+  "/ifs/research/:section?": [
+    "DIYgod"
   ],
   "/ifun/n/category/:id?": [
     "nczitzk"
@@ -5985,20 +5963,20 @@
   "/informs/:category?": [
     "Fatpandac"
   ],
-  "/infzm/:id": [
-    "KarasuShin",
-    "ranpox",
-    "xyqfer"
-  ],
   "/infzm/hot": [
     "KarasuShin",
     "ranpox",
     "xyqfer"
   ],
-  "/inoreader/rss/:user/:tag": [
-    "IvanWng97"
+  "/infzm/:id": [
+    "KarasuShin",
+    "ranpox",
+    "xyqfer"
   ],
   "/inoreader/html_clip/:user/:tag": [
+    "IvanWng97"
+  ],
+  "/inoreader/rss/:user/:tag": [
     "IvanWng97"
   ],
   "/inshokuten/bukken/:area?/:region?": [
@@ -6052,12 +6030,12 @@
   "/iqilu/v/:category{.+}?": [
     "nczitzk"
   ],
+  "/iqiyi/album/:id": [
+    "TonyRL"
+  ],
   "/iqiyi/user/video/:uid": [
     "talengu",
     "JimenezLi"
-  ],
-  "/iqiyi/album/:id": [
-    "TonyRL"
   ],
   "/iqnew/latest": [
     "nczitzk"
@@ -6068,12 +6046,12 @@
   "/ireader/new-books/:category?": [
     "DIYgod"
   ],
-  "/iresearch/weekly/:id?": [
-    "nczitzk"
-  ],
   "/iresearch/report/:type?/:id?": [
     "brilon",
     "Fatpandac",
+    "nczitzk"
+  ],
+  "/iresearch/weekly/:id?": [
     "nczitzk"
   ],
   "/iri-search/estate/:area?": [
@@ -6119,14 +6097,14 @@
   "/itslaw/judgements/:conditions": [
     "harveyqiu"
   ],
-  "/iwara/subscriptions": [
-    "FeCCC"
-  ],
   "/iwara/users/:username/:type?": [
     "Fatpandac"
   ],
   "/iwara/ranking/:type?/:sort?/:rating?": [
     "CaoMeiYouRen233"
+  ],
+  "/iwara/subscriptions": [
+    "FeCCC"
   ],
   "/ixigua/user/video/:uid/:disableEmbed?": [
     "FlashWingShadow",
@@ -6705,6 +6683,9 @@
   "/kuaidi100/company": [
     "NeverBehave"
   ],
+  "/kuaishou/profile/:principalId": [
+    "GuoChen-thlg"
+  ],
   "/kunchengblog/essay": [
     "nczitzk"
   ],
@@ -6904,12 +6885,12 @@
   "/lingowhale/topic/:id": [
     "TonyRL"
   ],
-  "/linkedin/company/:company_id/posts": [
-    "saifazmi"
-  ],
   "/linkedin/jobs/:job_types/:exp_levels/:keywords?/:routeParams?": [
     "BrandNewLifeJackie26",
     "zhoukuncheng"
+  ],
+  "/linkedin/company/:company_id/posts": [
+    "saifazmi"
   ],
   "/linkresearcher/:params": [
     "y9c",
@@ -6920,6 +6901,9 @@
   ],
   "/linovelib/volume/:id": [
     "rkscv"
+  ],
+  "/liquidai/blog": [
+    "ljh12138164"
   ],
   "/liquipedia/counterstrike/matches/:team": [
     "CookiePieWw"
@@ -6942,11 +6926,11 @@
   "/literotica/new": [
     "nczitzk"
   ],
-  "/liulinblog/itnews/:channel": [
-    "Fatpandac",
+  "/liulinblog/:channel?": [
     "nczitzk"
   ],
-  "/liulinblog/:channel?": [
+  "/liulinblog/itnews/:channel": [
+    "Fatpandac",
     "nczitzk"
   ],
   "/liulinblog/kuaixun": [
@@ -7006,6 +6990,9 @@
     "nczitzk",
     "ma6254"
   ],
+  "/lmsys/blog": [
+    "ljh12138164"
+  ],
   "/lmu/jobs": [
     "StarDxxx"
   ],
@@ -7034,13 +7021,13 @@
     "nczitzk",
     "LucunJi"
   ],
-  "/logclub/news/:id?": [
-    "nczitzk"
-  ],
   "/logclub/columnist/articleList/:id?": [
     "nczitzk"
   ],
   "/logclub/company/:id": [
+    "nczitzk"
+  ],
+  "/logclub/news/:id?": [
     "nczitzk"
   ],
   "/logclub/original": [
@@ -7055,10 +7042,10 @@
   "/logclub/tender": [
     "nczitzk"
   ],
-  "/logonews/": [
+  "/logonews/category/:category/:type": [
     "nczitzk"
   ],
-  "/logonews/category/:category/:type": [
+  "/logonews/": [
     "nczitzk"
   ],
   "/logonews/tag/:tag": [
@@ -7192,6 +7179,21 @@
   "/magnumphotos/magazine": [
     "IvanWng97"
   ],
+  "/mail/imap/:email/subaddress/:subaddress/:folder{.+}?": [
+    "kt286"
+  ],
+  "/mail/imap/:email/:folder{.+}?": [
+    "kt286"
+  ],
+  "/makerworld/contests": [
+    "TonyRL"
+  ],
+  "/makerworld/trending": [
+    "TonyRL"
+  ],
+  "/makerworld/user/:handle/upload": [
+    "TonyRL"
+  ],
   "/malaysiakini/:lang/:category?": [
     "quiniapiezoelectricity"
   ],
@@ -7200,6 +7202,9 @@
   ],
   "/mamibuy/:caty?": [
     "nczitzk"
+  ],
+  "/manager-dev/newsletter/:sort?": [
+    "Rjnishant530"
   ],
   "/mangadex/manga/:id/:lang?": [
     "vzz64",
@@ -7449,7 +7454,7 @@
     "nczitzk"
   ],
   "/mihoyo/zzz/:location?/:category?": [
-    "Yeye-0426"
+    "Coxwtwo"
   ],
   "/mikiki/": [
     "ashi-koki"
@@ -7728,6 +7733,9 @@
   "/naceweb/blog/:sort?": [
     "nczitzk"
   ],
+  "/nahs/jcyj/:category?": [
+    "pseudoyu"
+  ],
   "/namoc/zhanlan": [
     "magazian"
   ],
@@ -7755,6 +7763,12 @@
   ],
   "/nankai/yzb/:type?": [
     "sddzhyc"
+  ],
+  "/nanshanmuseum/consultIndex/:type": [
+    "magazian"
+  ],
+  "/nanshanmuseum/exhibition/topicList/:type": [
+    "magazian"
   ],
   "/nasa/apod-cn": [
     "nczitzk",
@@ -7960,7 +7974,8 @@
     "miles170"
   ],
   "/nextjs/blog": [
-    "equt"
+    "equt",
+    "ljh12138164"
   ],
   "/nga/forum/:fid/:recommend?": [
     "xyqfer"
@@ -8436,6 +8451,12 @@
   "/obsidian/themes": [
     "DIYgod"
   ],
+  "/oceanengine/index/:keyword/toutiao": [
+    "Jkker"
+  ],
+  "/oceanengine/index/:keyword": [
+    "Jkker"
+  ],
   "/oct0pu5/": [
     "octopus058",
     "wiketool"
@@ -8525,6 +8546,18 @@
   "/oo-software/changelog/:id": [
     "nczitzk"
   ],
+  "/openagentforum/channels/:id": [
+    "dungdinhmanh"
+  ],
+  "/openagentforum/channels": [
+    "dungdinhmanh"
+  ],
+  "/openagentforum/recent": [
+    "dungdinhmanh"
+  ],
+  "/openagentforum/tasks": [
+    "dungdinhmanh"
+  ],
   "/openai/chatgpt/release-notes": [
     "xbot"
   ],
@@ -8546,6 +8579,9 @@
   "/openalex/:journals/:type?/:ids?": [
     "emdoe"
   ],
+  "/openclaw/releases": [
+    "xbot"
+  ],
   "/openrice/:lang/hongkong/explore/chart/:category": [
     "after9"
   ],
@@ -8557,6 +8593,9 @@
   ],
   "/openrice/:lang/hongkong/voting/top/:categoryKey": [
     "after9"
+  ],
+  "/opensourceforu/:category?": [
+    "Rjnishant530"
   ],
   "/openwrt/releases/:brand/:model": [
     "DIYgod"
@@ -8754,6 +8793,12 @@
   "/peopo/topic/:topicId?": [
     "TonyRL"
   ],
+  "/perplexity/blog": [
+    "seeyangzhi"
+  ],
+  "/perplexity/changelog": [
+    "xbot"
+  ],
   "/petapixel/:category?": [
     "IvanWng97"
   ],
@@ -8782,6 +8827,17 @@
   ],
   "/piapro/user/:pid": [
     "hoilc"
+  ],
+  "/picnob/user/:id/:type?": [
+    "TonyRL",
+    "micheal-death",
+    "AiraNadih",
+    "DIYgod",
+    "hyoban",
+    "Rongronggg9"
+  ],
+  "/picnob.info/user/:id/:type?": [
+    "TonyRL"
   ],
   "/picuki/profile/:id/:type?/:functionalFlag?": [
     "hoilc",
@@ -8818,6 +8874,9 @@
   ],
   "/pinterest/user/:username/:type?": [
     "TonyRL"
+  ],
+  "/pitchfork/": [
+    "ashi-koki"
   ],
   "/pixabay/search/:q/:order?": [
     "TonyRL"
@@ -9038,13 +9097,13 @@
   "/psyche/type/:type": [
     "emdoe"
   ],
-  "/pts/dailynews": [
-    "nczitzk"
-  ],
   "/pts/category/:id": [
     "nczitzk"
   ],
   "/pts/curations": [
+    "nczitzk"
+  ],
+  "/pts/dailynews": [
     "nczitzk"
   ],
   "/pts/live/:id": [
@@ -9373,11 +9432,11 @@
   "/qztc/sjxy/:type": [
     "iQNRen"
   ],
-  "/radio/:id": [
-    "kt286",
+  "/radio/album/:id": [
     "nczitzk"
   ],
-  "/radio/album/:id": [
+  "/radio/:id": [
+    "kt286",
     "nczitzk"
   ],
   "/radio/zhibo/:id": [
@@ -9447,14 +9506,17 @@
   "/rescuetime/release-notes/:os?": [
     "nczitzk"
   ],
+  "/researchgate/publications/:id": [
+    "nczitzk"
+  ],
   "/resetera/thread/:id": [
     "ZEN-GUO"
   ],
   "/resonac/products": [
     "valuex"
   ],
-  "/reuters/investigates": [
-    "LyleLee"
+  "/restofworld/latest": [
+    "ljh12138164"
   ],
   "/reuters/:category/:topic?": [
     "LyleLee",
@@ -9463,6 +9525,9 @@
     "black-desk",
     "nczitzk",
     "pseudoyu"
+  ],
+  "/reuters/investigates": [
+    "LyleLee"
   ],
   "/reuters/my-news": [
     "dzx-dzx"
@@ -9566,6 +9631,12 @@
   "/runyeah/": [
     "TonyRL"
   ],
+  "/ruralindiaonline/articles": [
+    "Rjnishant530"
+  ],
+  "/ruralindiaonline/library/:section?": [
+    "Rjnishant530"
+  ],
   "/rustcc/jobs": [
     "CcccFz"
   ],
@@ -9615,6 +9686,9 @@
   ],
   "/sass/gs/:type": [
     "yanbot-team"
+  ],
+  "/savills/research/:site?": [
+    "DIYgod"
   ],
   "/scau/yzb": [
     "shengmaosu"
@@ -9681,6 +9755,15 @@
   ],
   "/scnu/library": [
     "fengkx"
+  ],
+  "/scnu/physics-school-announcements": [
+    "Shinonome28"
+  ],
+  "/scnu/physics-school-news": [
+    "Shinonome28"
+  ],
+  "/scnu/physics-school-research-news": [
+    "Shinonome28"
   ],
   "/scnu/ss": [
     "shengmaosu"
@@ -9957,6 +10040,12 @@
   "/shcstheatre/programs": [
     "fuzy112"
   ],
+  "/sherwood/news": [
+    "ljh12138164"
+  ],
+  "/sherwood/snacks": [
+    "ljh12138164"
+  ],
   "/shiep/:type/:id?": [
     "gumibea",
     "TeamSUEP"
@@ -9988,11 +10077,11 @@
   "/shoac/recent-show": [
     "TonyRL"
   ],
-  "/shopback/:store": [
-    "nczitzk"
-  ],
   "/shopback/cashback/:store/:market?": [
     "DIYgod"
+  ],
+  "/shopback/:store": [
+    "nczitzk"
   ],
   "/shopify/apps/:handle/reviews/:page?": [
     "PrintNow"
@@ -10108,10 +10197,10 @@
   "/sina/sports/:type": [
     "nczitzk"
   ],
-  "/sinchew/": [
+  "/sinchew/category/:category{.+}?": [
     "nczitzk"
   ],
-  "/sinchew/category/:category{.+}?": [
+  "/sinchew/": [
     "nczitzk"
   ],
   "/sinchew/latest": [
@@ -10236,10 +10325,10 @@
   "/snowpeak/us/new-arrivals": [
     "IvanWng97"
   ],
-  "/sobooks/date/:date?": [
+  "/sobooks/date/:year/:month": [
     "nczitzk"
   ],
-  "/sobooks/date/:year/:month": [
+  "/sobooks/date/:date?": [
     "nczitzk"
   ],
   "/sobooks/:category?": [
@@ -10310,8 +10399,14 @@
   "/southcn/nfapp/reporter/:reporter": [
     "TimWu007"
   ],
+  "/southseattleemerald/:section?": [
+    "abirck"
+  ],
   "/soweather/warn": [
     "TinkoLiu"
+  ],
+  "/spankbang/new_videos": [
+    "TonyRL"
   ],
   "/speedrun/games": [
     "DIYgod"
@@ -10420,6 +10515,12 @@
   "/ssydt/article/:id?": [
     "nczitzk"
   ],
+  "/stackoverflow/": [
+    "Rjnishant530"
+  ],
+  "/stackoverflow/newsletter": [
+    "Rjnishant530"
+  ],
   "/stanford/hazyresearch/blog": [
     "dvorak0"
   ],
@@ -10520,6 +10621,9 @@
   ],
   "/substack/subscribe/:user": [
     "pseudoyu"
+  ],
+  "/supabase/blog": [
+    "ljh12138164"
   ],
   "/supchina/": [
     "nczitzk"
@@ -10741,6 +10845,9 @@
   "/techcrunch/category/:categoryId": [
     "MilliumOrion"
   ],
+  "/techcrunch/home/:section?": [
+    "Rjnishant530"
+  ],
   "/techcrunch/news": [
     "IvanWng97"
   ],
@@ -10774,14 +10881,11 @@
   "/telecompaper/search/:keyword?/:company?/:sort?/:period?": [
     "nczitzk"
   ],
-  "/telegram/media/:entityName/:messageId": [
-    "synchrone"
-  ],
-  "/telegram/stories/:username/:story?": [
-    "synchrone"
-  ],
   "/telegram/blog": [
     "fengkx"
+  ],
+  "/telegram/media/:entityName/:messageId": [
+    "synchrone"
   ],
   "/telegram/channel/:username/:routeParams?": [
     "DIYgod",
@@ -10791,6 +10895,9 @@
   ],
   "/telegram/stickerpack/:name": [
     "DIYgod"
+  ],
+  "/telegram/stories/:username/:story?": [
+    "synchrone"
   ],
   "/temponw/estates/:area?": [
     "pseudoyu"
@@ -10803,6 +10910,9 @@
   ],
   "/tencent/cloud/developer/column/:categoryId?": [
     "lyling"
+  ],
+  "/tencent/hunyuan/research/:lang?": [
+    "ljh12138164"
   ],
   "/tencent/news/author/:mid": [
     "LogicJake",
@@ -10904,6 +11014,9 @@
     "AgFlore",
     "pseudoyu"
   ],
+  "/thelastboringslide/challenge": [
+    "Rjnishant530"
+  ],
   "/themoviedb/collection/:id/:lang?": [
     "x2cf"
   ],
@@ -10919,9 +11032,6 @@
   "/themoviedb/trending/:mediaType/:timeWindow/:lang?": [
     "x2cf"
   ],
-  "/thenewslens/latest-article/:sort{.+}?": [
-    "nczitzk"
-  ],
   "/thenewslens/author/:id/:sort{.+}?": [
     "nczitzk"
   ],
@@ -10929,6 +11039,9 @@
     "nczitzk"
   ],
   "/thenewslens/channel/:id/:sort{.+}?": [
+    "nczitzk"
+  ],
+  "/thenewslens/latest-article/:sort{.+}?": [
     "nczitzk"
   ],
   "/thenewslens/news/:sort{.+}?": [
@@ -10982,6 +11095,12 @@
   "/theverge/:hub?": [
     "HenryQW",
     "vbali"
+  ],
+  "/thewirehindi/category/:category": [
+    "Rjnishant530"
+  ],
+  "/thewirehindi/": [
+    "Rjnishant530"
   ],
   "/thinkingmachines/news": [
     "w3nhao"
@@ -11106,6 +11225,9 @@
   "/toei/ridership": [
     "pseudoyu"
   ],
+  "/together/blog": [
+    "ljh12138164"
+  ],
   "/tokeninsight/blog/:lang?": [
     "fuergaosi233"
   ],
@@ -11123,6 +11245,9 @@
   ],
   "/tongji/bks": [
     "shiquda"
+  ],
+  "/tongji/cs": [
+    "MXH814"
   ],
   "/tongji/gs": [
     "sitdownkevin"
@@ -11143,9 +11268,6 @@
   "/tongshang/": [
     "snipersteve"
   ],
-  "/toodaylab/posts": [
-    "nczitzk"
-  ],
   "/toodaylab/column/:id": [
     "nczitzk"
   ],
@@ -11153,6 +11275,9 @@
     "nczitzk"
   ],
   "/toodaylab/hot": [
+    "nczitzk"
+  ],
+  "/toodaylab/posts": [
     "nczitzk"
   ],
   "/toodaylab/topic/:id": [
@@ -11175,6 +11300,9 @@
   ],
   "/toutiao/user/token/:token": [
     "TonyRL"
+  ],
+  "/towardsdatascience/latest": [
+    "mintyfrankie"
   ],
   "/tpre/cqzr": [
     "kt286"
@@ -11287,9 +11415,6 @@
   "/twitch/video/:login/:filter?": [
     "hoilc"
   ],
-  "/twitter/trends/:woeid?": [
-    "sakamossan"
-  ],
   "/twitter/home_latest/:routeParams?": [
     "DIYgod",
     "CaoMeiYouRen"
@@ -11319,6 +11444,9 @@
   ],
   "/twitter/spaces/:username": [
     "DIYgod"
+  ],
+  "/twitter/trends/:woeid?": [
+    "sakamossan"
   ],
   "/twitter/tweet/:id/status/:status/:original?": [
     "LarchLiu",
@@ -11380,6 +11508,9 @@
   "/ucas/job/:type?": [
     "Fatpandac"
   ],
+  "/uchicago/journals/current/:journal": [
+    "TonyRL"
+  ],
   "/udn/news/breakingnews/:id": [
     "miles170",
     "pseudoyu"
@@ -11397,8 +11528,23 @@
     "talengu",
     "mobyw"
   ],
+  "/uestc/bbs/:types?": [
+    "huyyi"
+  ],
   "/uestc/cqe/:type?": [
     "truobel",
+    "mobyw"
+  ],
+  "/uestc/gr/:type?": [
+    "huyyi",
+    "mobyw"
+  ],
+  "/uestc/jwc/:type?": [
+    "achjqz",
+    "mobyw"
+  ],
+  "/uestc/news/:type?": [
+    "achjqz",
     "mobyw"
   ],
   "/uestc/scse": [
@@ -11411,21 +11557,6 @@
   ],
   "/uestc/sise/:type?": [
     "Yadomin",
-    "mobyw"
-  ],
-  "/uestc/bbs/:types?": [
-    "huyyi"
-  ],
-  "/uestc/gr/:type?": [
-    "huyyi",
-    "mobyw"
-  ],
-  "/uestc/jwc/:type?": [
-    "achjqz",
-    "mobyw"
-  ],
-  "/uestc/news/:type?": [
-    "achjqz",
     "mobyw"
   ],
   "/ui.cn/article": [
@@ -11446,6 +11577,9 @@
   "/ulapia/research/latest": [
     "Fatpandac"
   ],
+  "/umass/amherst/csnews": [
+    "GammaPi"
+  ],
   "/umass/amherst/ecenews": [
     "GammaPi"
   ],
@@ -11456,9 +11590,6 @@
     "GammaPi"
   ],
   "/umass/amherst/ipostories": [
-    "GammaPi"
-  ],
-  "/umass/amherst/csnews": [
     "GammaPi"
   ],
   "/un/scveto": [
@@ -11472,6 +11603,9 @@
   ],
   "/unit-image/films/:type?": [
     "MisteryMonster"
+  ],
+  "/unitree/news/:lang?": [
+    "chaster987"
   ],
   "/unraid/community-apps": [
     "KTachibanaM"
@@ -11491,8 +11625,25 @@
   "/upc/yjs": [
     "shengmaosu"
   ],
+  "/ups/track/:trackingNumber": [
+    "Aquabet"
+  ],
+  "/uptimerobot/rss/:id/:routeParams?": [
+    "Rongronggg9"
+  ],
+  "/uraaka-joshi/:id": [
+    "SettingDust",
+    "Halcao"
+  ],
+  "/uraaka-joshi/": [
+    "SettingDust",
+    "Halcao"
+  ],
   "/urbandictionary/random": [
     "TonyRL"
+  ],
+  "/uscc/research": [
+    "pseudoyu"
   ],
   "/usenix/loginonline": [
     "wu-yufei"
@@ -11585,6 +11736,9 @@
   "/v2rayshare/": [
     "77taibai"
   ],
+  "/valueresearchonline/knowledge-center/:section": [
+    "Rjnishant530"
+  ],
   "/vb-audio/voicemeeter/changelog": [
     "TonyRL"
   ],
@@ -11605,6 +11759,9 @@
   ],
   "/vice/topic/:topic/:language?": [
     "K33k0"
+  ],
+  "/videogameschronicle/latest": [
+    "ljh12138164"
   ],
   "/vimeo/category/:category/:staffpicks?": [
     "MisteryMonster"
@@ -11762,9 +11919,6 @@
   "/webtoons/:lang/:category/:name/:id": [
     "machsix"
   ],
-  "/wechat/wechat2rss/:id": [
-    "TonyRL"
-  ],
   "/wechat/announce": [
     "xyqfer"
   ],
@@ -11793,6 +11947,12 @@
   ],
   "/wechat/uread/:userid": [
     "kt286"
+  ],
+  "/wechat/wechat2rss/:id": [
+    "TonyRL"
+  ],
+  "/weekendhk/": [
+    "TonyRL"
   ],
   "/wegene/column/:type/:category": [
     "LogicJake"
@@ -12309,13 +12469,13 @@
   "/xyu/index/tzgg": [
     "JinMokai"
   ],
-  "/xyzrank/": [
-    "nczitzk"
-  ],
   "/xyzrank/hot-episodes-new": [
     "nczitzk"
   ],
   "/xyzrank/hot-podcasts": [
+    "nczitzk"
+  ],
+  "/xyzrank/": [
     "nczitzk"
   ],
   "/xyzrank/new-podcasts": [
@@ -12837,13 +12997,19 @@
   "/zju/sis/:type": [
     "Alex222222222222"
   ],
-  "/zjut/design/:type": [
-    "yikZero"
+  "/zju/zjumaa/exhibition/:type": [
+    "magazian"
+  ],
+  "/zju/zjumaa/notice": [
+    "magazian"
   ],
   "/zjut/cs/:type": [
     "zhullyb"
   ],
   "/zjut/da/:type": [
+    "yikZero"
+  ],
+  "/zjut/design/:type": [
     "yikZero"
   ],
   "/zjut/:type?": [
