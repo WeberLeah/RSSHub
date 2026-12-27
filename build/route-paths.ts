@@ -90,7 +90,7 @@ export type RoutePath =
   | `/78dm/:category{.+}?`
   | `/7gogo/user/:username`
   | `/7mmtv/:language?/:category?/:type?`
-  | `/80lv/articles/:category?`
+  | `/80.lv/articles/:category?`
   | `/81/81rc/:category{.+}?`
   | `/81/jfjb/:page?`
   | `/8264/list/:id?`
@@ -348,6 +348,7 @@ export type RoutePath =
   | `/bbc/zhongwen/topics/:topic/:variant?`
   | `/bc3ts/post/list/:sort?`
   | `/bcg/search/:params?`
+  | `/beating/article`
   | `/behance/:user/:type?`
   | `/beijingprice/:category{.+}?`
   | `/bellroy/new-releases`
@@ -2573,6 +2574,7 @@ export type RoutePath =
   | `/nltimes/news/:category?`
   | `/nmc/publish/:id{.+}?`
   | `/nmc/weatheralarm/:province?`
+  | `/nmefc/climate-watch`
   | `/nmtv/column/:id?`
   | `/nobelprize/:caty?`
   | `/nodejs/blog/:language?`
